@@ -4,15 +4,15 @@ project:
     - title: Fornax Community Events
       file: landing-page.md
     - title: AAS 249 Splinter
-      file: content/AAS249-Splinter/AAS249-Splinter.md
+      file: events/2027/aas249-splinter/AAS249-Splinter.md
       children:
         - title: "Module 1: Intro to Fornax"
-          file: content/AAS249-Splinter/AAS249-intro-fornax.md
+          file: events/2027/aas249-splinter/AAS249-intro-fornax.md
         - title: "Module 2: Euclid DR1"
-          file: content/AAS249-Splinter/AAS249-euclid.md
+          file: events/2027/aas249-splinter/AAS249-euclid.md
         - title: "Module 3: SPHEREx DR1"
-          file: content/AAS249-Splinter/AAS249-spherex.md
+          file: events/2027/aas249-splinter/AAS249-spherex.md
         - title: "Module 4: HEASARC"
-          file: content/AAS249-Splinter/AAS249-heasarc.md
+          file: events/2027/aas249-splinter/AAS249-heasarc.md
         - title: "Module 5: TESS & JWST"
-          file: content/AAS249-Splinter/AAS249-tess-jwst.md
+          file: events/2027/aas249-splinter/AAS249-tess-jwst.md
